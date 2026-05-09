@@ -1,0 +1,14 @@
+{
+  "id": "SystemMonitor",
+  "name": "System Monitor",
+  "description": "A system monitor desktop widget",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "type": "desktop",
+  "capabilities": ["desktop-widget"],
+  "component": "./SystemMonitorDesktop.qml",
+  "icon": "speed",
+  "settings": "./SystemMonitorSettings.qml",
+  "requires_dms": ">=1.0.0",
+  "permissions": ["settings_read", "settings_write"]
+}

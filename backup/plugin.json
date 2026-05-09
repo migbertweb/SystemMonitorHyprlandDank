@@ -1,0 +1,16 @@
+{
+    "id": "SystemMonitor",
+    "name": "System Monitor Desktop",
+    "description": "Monitor system resources directly on your desktop.",
+    "version": "1.0.0",
+    "author": "Your Name",
+    "icon": "speed",
+    "type": "desktop",
+    "capabilities": ["desktop-widget"],
+    "component": "./SystemMonitorDesktop.qml",
+    "settings": "./SystemMonitorSettings.qml",
+    "permissions": [
+        "settings_read",
+        "settings_write"
+    ]
+}
